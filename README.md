@@ -1,21 +1,3 @@
-
----
-
-## AI/ML open-source contributions
-
-Selected pull requests merged upstream in LLM and AI-agent projects:
-
-| Project | Area | Summary | Pull Request |
-| :--- | :--- | :--- | :--- |
-| **OpenAI / Agents SDK** | AI agents | Fix concurrent SQLite session startup failures | [#4987](https://github.com/openai/openai-agents-python/pull/4987) |
-| **Mozilla AI / any-llm** | Local LLM inference | Move vLLM, llama.cpp, and Cascadia providers into the registry and fix API-key handling | [#1421](https://github.com/mozilla-ai/any-llm/pull/1421) |
-| **Mozilla AI / any-llm** | LLM provider integration | Support providers with optional API keys | [#1416](https://github.com/mozilla-ai/any-llm/pull/1416) |
-| **Mozilla AI / any-llm** | LLM provider integration | Expose native Anthropic Messages API support in provider metadata | [#1422](https://github.com/mozilla-ai/any-llm/pull/1422) |
-| **Mozilla AI / any-llm** | AI agent tools | Accept Anthropic container objects for Skills | [#1411](https://github.com/mozilla-ai/any-llm/pull/1411) |
-| **Hugging Face / relore** | AI agent project memory | Preserve explicit signal filters when expanding a search | [#82](https://github.com/huggingface/relore/pull/82) |
-
----
-
 ## Projects
 
 ### Developer tools
